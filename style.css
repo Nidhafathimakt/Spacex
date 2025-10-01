@@ -1,0 +1,119 @@
+body {
+  margin: 0;
+  background-color: #000 !important;  /* makes the whole page black */
+  color: #fff; /
+}
+
+.navbar {
+  background-color: #000;
+  padding: 1rem 2rem;
+}
+
+.navbar-brand img {
+  height: 20px;
+}
+
+.navbar-nav .nav-link {
+  color: #fff;
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 12px;
+  margin: 0 10px;
+  position: relative;
+}
+
+.nav-item.dropdown .nav-link {
+  border: 1px solid #555;
+  border-radius: 4px;
+  padding: 6px 12px;
+}
+
+.nav-item.dropdown .dropdown-menu {
+  background: #000;
+}
+
+.nav-item.dropdown .dropdown-item {
+  color: #fff;
+}
+
+.nav-item.dropdown .dropdown-item:hover {
+  background: #222;
+}
+
+h2{
+    font-size: 40px;
+}
+
+.space-content,
+.spaceflight-content {
+  max-width: 650px;     
+  left: 35%;
+  top: 25%;            
+}
+.launch-content{
+  left: 10%;
+    top:20%;
+    max-width: 680px;  
+}
+.launch-content p,
+.delivering-content p,
+.space-content p,
+.planet-text p{
+  font-size: 15px;
+}
+.space-btn,
+.launch,
+.delivery-btn {
+  background: rgba(0, 0, 0, 0.6); 
+  color: #fff;
+  border-radius: 5;               
+}
+.delivering-content{
+  left: 10%;
+   top: 25%; 
+   max-width: 680px; 
+}
+
+@media (max-width: 768px) {
+    .space-content{
+      top: 50%;
+  left: 10%;            
+}
+.planet-text h2{
+    font-size: 35px;
+}
+.space-content h2 {
+    font-size: 30px;
+}
+
+.launch-content{
+    top:50%;
+}
+
+.spaceflight-content h2,
+.delivering-content h2,
+ .launch-content h2{
+    font-size: 20px;
+}
+.spaceflight-content p,
+.delivering-content p,
+ .launch-content p {
+    font-size: 10px;
+}
+.spaceflight-content{
+    top: 60%;
+    left: 5%;
+}
+.spaceflight-btn,
+.space-btn,
+.delivering-btn,
+.launch{
+    width: 30%;
+    font-size: 8px;
+    height: 25px;
+}
+.delivering-content{
+  top: 50%;
+}
+
+}

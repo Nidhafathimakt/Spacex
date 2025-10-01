@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpaceX Clone</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/d/de/SpaceX-Logo.svg" alt="SpaceX Logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Vehicles</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Launches</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Human Spaceflight</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Rideshare</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Starlink</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Starshield</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Company</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Shop</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link active dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">Upcoming Launches</a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" href="#">Starlink Mission</a></li>
+                            <li><a class="dropdown-item" href="#">NG-23 Mission</a></li>
+                            <li><a class="dropdown-item" href="#">All Upcoming Launches</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="container-fluid planet p-0">
+        <div class="row g-0 align-items-center">
+            <div
+                class="col-lg-6 col-md-6 col-sm-12 d-flex flex-column justify-content-center text-white p-5 planet-text">
+                <h2 class="text-uppercase fw-bold mb-3">Making Life <br>Multiplanetary</h2>
+                <p class="lead mb-3">
+                    SpaceX was founded under the belief that a future where humanity is out exploring
+                    the stars is fundamentally more exciting than one where we are not.
+                </p>
+                <button class="btn btn-outline-secondary text-uppercase align-self-start">Explore →</button>
+            </div>
+            <div class="col-lg-6 col-md-6 col-sm-12 p-0 planet-video">
+                <video autoplay loop muted playsinline preload="auto" class="w-100 h-100"
+                    style="display:block; object-fit: cover;" disablepictureinpicture>
+                    <source src="Mobile_v4_HB_e1d2eda88f.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <section class="space position-relative container-fluid p-0">
+        <img src="Revolutionizing_Space_Tech_Mobile_45093b17b7.jpg" class="w-100 h-100 object-fit-cover" alt="">
+        <div class="space-content position-absolute  translate-middle-y text-white px-4 px-md-5">
+            <h2 class="fw-bold ">
+                REVOLUTIONIZING SPACE TECHNOLOGY
+            </h2>
+            <p class="lead mb-4">
+                SpaceX’s Starship spacecraft and Super Heavy rocket is a fully reusable
+                transportation system designed to carry both crew and cargo to Earth orbit,
+                the Moon, Mars, and beyond.
+            </p>
+            <button class="btn btn-outline-secondary text-uppercase align-self-start space-btn">Learn More →</button>
+        </div>
+    </section>
+
+    <section class="rocket-launch position-relative container-fluid p-0">
+        <video autoplay loop muted playsinline preload="auto" class="w-100 h-100"
+            style="display:block; object-fit: cover;" disablepictureinpicture>
+            <source src="Leading_Launch_Service_Mobile_02email_c06f4154a8.mp4" type="video/mp4">
+        </video>
+        <div class="launch-content position-absolute  translate-middle-y text-white px-4 px-md-5">
+            <h2 class=" fw-bold text-uppercase display-5">World’s leading launch service provider</h2>
+            <p class="lead mb-4">
+                SpaceX leads the world in launches with its reliable, reusable rockets and is developing the fully
+                and
+                rapidly reusable rockets necessary to transform humanity’s ability to access space into something
+                as
+                routine as air travel.
+            </p>
+             <button class="btn btn-outline-secondary text-uppercase align-self-start launch">reserve your ride →</button>
+        </div>
+    </section>
+
+    <section class="spaceflight position-relative container-fluid p-0">
+        <img src="Advancing_Human_Spaceflight_Desktop_61c8ba1c67.jpg" class="w-100 h-100 object-fit-cover" alt="">
+        <div class="spaceflight-content position-absolute  translate-middle-y text-white px-4 px-md-5">
+            <h2 class="fw-bold text-uppercase ">
+                Advancing Human <br> Spaceflight
+            </h2>
+            <p class="lead mb-4">
+                Since returning human spaceflight capabilities to the United States in 2020, SpaceX is
+                helping build a new era where not just hundreds of people, but thousands and ultimately millions will
+                be able to explore space.
+            </p>
+            <button class="btn btn-outline-secondary text-uppercase align-self-start text-white spaceflight-btn">join a mission →</button>
+        </div>
+    </section>
+
+    <section class="delivering position-relative container-fluid p-0">
+        <video autoplay loop muted playsinline preload="auto" class="w-100 h-100"
+            style="display:block; object-fit: cover;" disablepictureinpicture>
+            <source src="Starlink_12_10_20250428_Deploy_website_MOBILE_02_6c0f367324 (1).mp4" type="video/mp4">
+        </video>
+        <div class="delivering-content position-absolute  translate-middle-y text-white px-4 px-md-5">
+            <h2 class=" fw-bold text-uppercase ">Delivering high-speed internet from space</h2>
+            <p class="lead mb-4">
+               Starlink is the world’s most advanced satellite constellation in low-Earth orbit, delivering
+         reliable broadband internet capable of supporting streaming, online gaming, video calls, and more.
+            </p>
+            <button class="btn btn-outline-secondary align-self-start delivering-btn text-white">
+                ORDER NOW →
+            </button>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
